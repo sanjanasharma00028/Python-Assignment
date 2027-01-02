@@ -26,11 +26,9 @@ SI=P*R*T/100
 print("Simple Interest:",SI)
 
 #Q5.
-num=int(input("Enter the number: "))
-if num%2==0:
-    print("The number is Even")
-else:
-    print("The number is Odd")
+num=int(input("Enter a number:"))
+result=["Even","Odd"]
+print("The number is:",result[num%2])
 
 #Q6.
 num=int(input("Enter the number:"))
